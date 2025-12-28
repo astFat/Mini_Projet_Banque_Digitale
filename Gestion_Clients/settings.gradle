@@ -1,0 +1,8 @@
+rootProject.name = 'Gestion_Clients'
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+

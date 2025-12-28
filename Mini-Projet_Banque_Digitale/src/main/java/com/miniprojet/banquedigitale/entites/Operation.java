@@ -1,0 +1,25 @@
+package com.miniprojet.banquedigitale.entites;
+
+import com.miniprojet.banquedigitale.enums.TypeOp;
+import jakarta.persistence.*;
+import lombok.*;
+
+import java.util.Date;
+
+@Entity
+@Data @NoArgsConstructor @AllArgsConstructor
+public class Operation {
+
+    @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    private Date dateOp;
+    private double montant;
+
+    @Enumerated(EnumType.STRING)
+    private TypeOp type;
+
+    @ManyToOne
+    private CompteBancaire compte;
+}
+
